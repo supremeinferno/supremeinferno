@@ -121,16 +121,10 @@ status: always mid-refactor
 
 <div align="center">
 
-## 📫 reach me
-
-<sub>always happy to talk ML, agents, or satellites</sub>
-
-<br><br>
+## reach me
 
 [![GitHub](https://img.shields.io/badge/GitHub-supremeinferno-0d0221?style=for-the-badge&logo=github&logoColor=e0aaff)](https://github.com/supremeinferno)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-pranavgarg317-0d0221?style=for-the-badge)](https://linkedin.com/in/pranavgarg317)
 [![Email](https://img.shields.io/badge/Email-317madhavgarg-0d0221?style=for-the-badge&logo=gmail&logoColor=e0aaff)](mailto:317madhavgarg@gmail.com)
-
-<br>
 
 </div>
