@@ -55,15 +55,6 @@ status: always mid-refactor
 </tr>
 </table>
 
-<br>
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=supremeinferno&layout=compact&theme=radical&hide_border=true&bg_color=0d0221&title_color=e0aaff&text_color=ffffff&border_radius=10" width="48%"/>
-
-</div>
-
-<br>
 
 <div align="center">
 
@@ -118,13 +109,3 @@ status: always mid-refactor
 </table>
 
 <br>
-
-<div align="center">
-
-## reach me
-
-[![GitHub](https://img.shields.io/badge/GitHub-supremeinferno-0d0221?style=for-the-badge&logo=github&logoColor=e0aaff)](https://github.com/supremeinferno)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pranavgarg317-0d0221?style=for-the-badge)](https://linkedin.com/in/pranavgarg317)
-[![Email](https://img.shields.io/badge/Email-317madhavgarg-0d0221?style=for-the-badge&logo=gmail&logoColor=e0aaff)](mailto:317madhavgarg@gmail.com)
-
-</div>
