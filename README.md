@@ -2,14 +2,18 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-dark.svg">
-  <img src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-light.svg" align="right" width="36%" alt="ASCII portrait of Pranav Garg">
+  <img src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-light.svg" align="right" width="36%" alt="ASCII portrait of Pranav Garg with a small satellite in orbit around him">
 </picture>
 
 Third-year CS undergrad at Thapar Institute, Patiala. I build AI tools and systems in Go, from an orbit model written from scratch to a meeting assistant that answers only from what was said.
 
 Right now I'm trying to make agents actually useful.
 
-[LinkedIn](https://www.linkedin.com/in/pranavgarg317) · [Live satellite tracker](https://supremeinferno.github.io/orbitscreen/)
+<!-- closest:start -->
+**Overhead today:** 2023-091F and STARLINK-34026 are predicted to pass 46 m apart (give or take a kilometre) at 14.3 km/s, 23 Dec 00:03 UTC. My [satellite tracker](https://supremeinferno.github.io/orbitscreen/) picks this daily from 21,000+ objects.
+<!-- closest:end -->
+
+[LinkedIn](https://www.linkedin.com/in/pranavgarg317)
 
 ### Work
 
