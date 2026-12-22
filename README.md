@@ -1,8 +1,8 @@
 # Pranav Garg
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-dark.svg">
-  <img src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-light.svg" align="right" width="36%" alt="ASCII portrait of Pranav Garg with a small satellite in orbit around him">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supremeinferno/supremeinferno/7daaf7e3c9aa73ac46d95f57052599d17852809b/assets/portrait-dark.svg">
+  <img src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/7daaf7e3c9aa73ac46d95f57052599d17852809b/assets/portrait-light.svg" align="right" width="36%" alt="ASCII portrait of Pranav Garg">
 </picture>
 
 Third-year CS undergrad at Thapar Institute, Patiala. I build AI tools and systems in Go, from an orbit model written from scratch to a meeting assistant that answers only from what was said.
