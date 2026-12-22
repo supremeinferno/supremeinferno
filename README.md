@@ -1,147 +1,28 @@
-<div align="center">
-
-[<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=6,11,20&height=200&section=header&text=PRANAV%20GARG&fontSize=50&fontColor=ffffff&fontAlignY=45&desc=full-stack%20ML%20%2F%20AI%20engineer%20in%20training&descAlignY=65&descSize=17&descColor=e0aaff&animation=twinkle"/>](https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20&height=200&section=header&text=PRANAV%20GARG&fontSize=50&fontColor=ffffff&fontAlignY=45&desc=full-stack%20ML%20%2F%20AI%20engineer%20in%20training&descAlignY=65&descSize=17&descColor=e0aaff&animation=twinkling)
-
-</div>
-
-<br>
-
-<table width="100%">
-<tr>
-<td width="38%" valign="middle" align="center">
-
-<img src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/profile-ascii.svg" width="100%"/>
-
-</td>
-<td width="62%" valign="top">
-
-### about me
-
-I'm a CS undergrad exploring machine learning, computer vision, and full-stack development. I learn best by building things myself — sometimes that means starting from scratch, breaking something, and spending way too long figuring out what went wrong.
-Most of my projects are around AI/ML, from models and RAG systems to the applications built around them. I'm interested in the whole process, not just getting a model to work, but making something usable out of it.
-Currently learning, building, and figuring things out as I go.
-
-### focus
-
-```yaml
-role: CS undergrad, 3rd year
-domain: ML / CV / Agentic AI
-mode: building > theorising
-current_obsession: making agents
-                    actually useful
-status: always mid-refactor
-```
-
-</td>
-</tr>
-</table>
-
-<div align="center">
+# Pranav Garg
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supremeinferno/supremeinferno/output/snake-dark.svg">
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/output/snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-dark.svg">
+  <img src="https://raw.githubusercontent.com/supremeinferno/supremeinferno/main/assets/portrait-light.svg" align="right" width="36%" alt="ASCII portrait of Pranav Garg">
 </picture>
 
-<sub>eats my contribution graph, one commit at a time — auto-updates daily</sub>
+Third-year CS undergrad in Patiala. I build AI tools and systems in Go, from an orbit model written from scratch to a meeting assistant that answers only from what was said.
 
-</div>
+Right now I'm trying to make agents actually useful.
 
-<br>
+[LinkedIn](https://www.linkedin.com/in/pranavgarg317) · [Live satellite tracker](https://supremeinferno.github.io/orbitscreen/)
 
-<div align="center">
+### Work
 
-### 📡 activity
+**[orbitscreen](https://github.com/supremeinferno/orbitscreen)** finds satellites about to pass close to each other. The SGP4 orbit model is written from scratch in Go, and it checks 32,000+ objects over 7 days in 5 minutes on a laptop. Given the same orbit data, it finds every close approach that CelesTrak's reference service does. [Live](https://supremeinferno.github.io/orbitscreen/)
 
-</div>
+**[satnogs-pipeline](https://github.com/supremeinferno/satnogs-pipeline)** watches the batteries of five small satellites through radio data shared by volunteers. It works out when each one is in sunlight, so it can warn about a battery that drains when it should be charging. Go, RabbitMQ and PostgreSQL, on Docker Compose or Kubernetes. [Live](https://supremeinferno.github.io/satnogs-pipeline/)
 
-<table width="100%">
-<tr>
-<td width="50%">
-<img src="https://github-stats-extended.vercel.app/api?username=supremeinferno&show_icons=true&show=prs_merged&theme=radical&hide_border=true&bg_color=0d0221&title_color=e0aaff&icon_color=c77dff&text_color=ffffff&border_radius=10" width="100%"/>
-</td>
-<td width="50%">
-<img src="https://streak-stats.demolab.com/?user=supremeinferno&theme=radical&hide_border=true&background=0d0221&ring=c77dff&fire=e0aaff&currStreakLabel=e0aaff&border_radius=10&v=2" width="100%"/>
-</td>
-</tr>
-</table>
+**[Morrow](https://github.com/supremeinferno/Morrow)** turns a meeting recording into a summary, decisions and action items, then lets you ask it questions. Whisper transcribes, and a RAG chatbot answers only from the transcript. [Live](https://trymorrow.vercel.app)
 
-<br>
+**[Drishti AI](https://github.com/supremeinferno/Drishti-AI)** tells a blind or low-vision person what is around them, how far away and in which direction. YOLOv8 and ByteTrack follow each object, and danger is always spoken first. Working prototype on a laptop webcam.
 
-<div align="center">
+Also: [emotion detection](https://github.com/supremeinferno/emotion-detection-opencv) from webcam video, and a [hostel management app](https://github.com/supremeinferno/hostel-management-system) in Go and Oracle PL/SQL.
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=supremeinferno&layout=compact&theme=radical&hide_border=true&bg_color=0d0221&title_color=e0aaff&text_color=ffffff&border_radius=10" width="48%"/>
+### Tools
 
-</div>
-
-<br>
-
-<div align="center">
-
-## 🛸 project showcase
-
-<sub>a few things I've actually shipped, not just started</sub>
-
-</div>
-
-<br>
-
-<table width="100%">
-<tr>
-<td width="8%" align="center"><h1>🛰️</h1></td>
-<td width="92%">
-
-**[orbitscreen](https://github.com/supremeinferno/orbitscreen)** — *Go · WebAssembly · three.js* · [live demo](https://supremeinferno.github.io/orbitscreen/)
-<br>Every satellite in orbit (~21k objects), moving live on a 3D Earth, plus every close approach between them over the next 7 days. SGP4 written from scratch in Go and validated against CelesTrak SOCRATES.
-
-</td>
-</tr>
-<tr><td colspan="2"><br></td></tr>
-<tr>
-<td width="8%" align="center"><h1>📡</h1></td>
-<td width="92%">
-
-**[satnogs-pipeline](https://github.com/supremeinferno/satnogs-pipeline)** — *Go · RabbitMQ · PostgreSQL · Kubernetes* · [live demo](https://supremeinferno.github.io/satnogs-pipeline/)
-<br>Are small satellites' batteries OK? Decodes volunteer radio telemetry from SatNOGS and checks every reading against sunlight and the Earth's shadow, on a live 3D status page.
-
-</td>
-</tr>
-<tr><td colspan="2"><br></td></tr>
-<tr>
-<td width="8%" align="center"><h1>🎙️</h1></td>
-<td width="92%">
-
-**[Morrow](https://github.com/supremeinferno/Morrow)** — *Whisper · Groq · FastAPI · React* · [live demo](https://trymorrow.vercel.app)
-<br>AI meeting assistant: upload a recording and get the summary, decisions, action items and open questions, then chat with the meeting. Answers only from what was actually said.
-
-</td>
-</tr>
-<tr><td colspan="2"><br></td></tr>
-<tr>
-<td width="8%" align="center"><h1>🧠</h1></td>
-<td width="92%">
-
-**[CODEX](https://github.com/supremeinferno/codex-neural)** — *LangChain · Tavily · FastAPI · React* · [live demo](https://codex-neural.vercel.app)
-<br>Multi-agent research assistant: a search agent finds sources and a writer agent turns them into a cited report. Also has a PDF Q&A mode that answers with page numbers.
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-## 📫 reach me
-
-<sub>always happy to talk ML, agents, or satellites</sub>
-
-<br><br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-supremeinferno-0d0221?style=for-the-badge&logo=github&logoColor=e0aaff)](https://github.com/supremeinferno)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pranavgarg317-0d0221?style=for-the-badge)](https://linkedin.com/in/pranavgarg317)
-[![Email](https://img.shields.io/badge/Email-317madhavgarg-0d0221?style=for-the-badge&logo=gmail&logoColor=e0aaff)](mailto:317madhavgarg@gmail.com)
-
-<br>
-
-</div>
+Python, Go, JavaScript, SQL · YOLOv8, OpenCV, LangChain, Chroma · FastAPI, React, PostgreSQL, RabbitMQ · Docker, Kubernetes, Prometheus
