@@ -23,7 +23,7 @@ Right now I'm trying to make agents actually useful.
 
 **[Drishti AI](https://github.com/supremeinferno/Drishti-AI)** tells a blind or low-vision person what is around them, how far away and in which direction. YOLOv8 and ByteTrack follow each object, and danger is always spoken first. Working prototype on a laptop webcam.
 
-Also: [emotion detection](https://github.com/supremeinferno/emotion-detection-opencv) from webcam video, a [hostel management app](https://github.com/supremeinferno/hostel-management-system) in Go and Oracle PL/SQL, and [campfires](https://github.com/oronanschel/friends-game/pull/44) for the browser game friends-game.
+Also: [emotion detection](https://github.com/supremeinferno/emotion-detection-opencv) from webcam video, a [hostel management app](https://github.com/supremeinferno/hostel-management-system) in Go and Oracle PL/SQL, and [campfires](https://github.com/oronanschel/friends-game) for the browser game friends-game.
 
 ### Tools
 
