@@ -17,6 +17,8 @@ Right now I'm trying to make agents actually useful.
 
 ### Work
 
+**[earthlapse](https://github.com/supremeinferno/earthlapse)** turns free Sentinel-2 satellite images into a timelapse of any place on Earth: one cloud-free picture per year since 2017, from one command. AI agents can use it through its MCP server, and it measures the open water in an area each year. Python.
+
 **[orbitscreen](https://github.com/supremeinferno/orbitscreen)** finds satellites about to pass close to each other. The SGP4 orbit model is written from scratch in Go, and it checks 32,000+ objects over 7 days in 5 minutes on a laptop. Given the same orbit data, it finds every close approach that CelesTrak's reference service does. [Live](https://supremeinferno.github.io/orbitscreen/)
 
 **[ASL translator](https://github.com/Sachin0P/WLASL-translator)** reads American Sign Language from a webcam and writes each sign as a word. The 100-word model gets 85% right on 3,557 test clips, nearly all from people it never saw in training. On the website, video stays in the browser and only body keypoints reach the server. PyTorch, MediaPipe and Go, built with [Sachin](https://github.com/Sachin0P).
